@@ -1,0 +1,6 @@
+POSTMETHOD : http://localhost:8080/email/send
+
+BODY : 
+	FORM DATA :
+		TEST : emailRequest : {"to" : ["sagarghat95@gmail.com","lesov90500@deposin.com"],"subject" : "Testing","text" : "This is for <h1> Testing </h1>"}  
+		FILE :file : select document
